@@ -5,7 +5,7 @@
  * 点击后显示风格选择器，选择风格后生成回复
  */
 
-import React, { useState, useRef } from 'react';
+import { useState, useRef } from 'react';
 import { StyleSelector } from './StyleSelector';
 import { AIService } from '../services/ai-service';
 import { TwitterDOM } from '../utils/twitter-dom';
@@ -21,7 +21,7 @@ interface ReplyToolbarButtonProps {
 export function ReplyToolbarButton({ tweetText, replyBox }: ReplyToolbarButtonProps) {
   const [isOpen, setIsOpen] = useState(false);
   const [isLoading, setIsLoading] = useState(false);
-  const [lastError, setLastError] = useState<AppError | null>(null);
+  const [, setLastError] = useState<AppError | null>(null);
   const [lastStyleId, setLastStyleId] = useState<string | null>(null);
   const buttonRef = useRef<HTMLButtonElement>(null);
 

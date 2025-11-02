@@ -4,7 +4,7 @@
  * 显示预设风格和自定义风格的下拉菜单
  */
 
-import React, { useState, useEffect, useRef } from 'react';
+import { useState, useEffect, useRef } from 'react';
 import type { ReplyStyle } from '../types';
 import { REPLY_STYLES } from '../types';
 import { StorageService } from '../services/storage-service';

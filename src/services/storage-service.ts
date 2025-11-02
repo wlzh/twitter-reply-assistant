@@ -98,7 +98,7 @@ export class StorageService {
    */
   static async clearAIConfig(): Promise<void> {
     try {
-      await chrome.storage.sync.remove(StorageKey.AI_CONFIG);
+      await chrome.storage.sync.remove(StorageKey.AI_CONFIG as string);
       console.log('AI config cleared');
     } catch (error) {
       console.error('Failed to clear AI config:', error);

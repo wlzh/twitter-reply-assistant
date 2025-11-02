@@ -4,7 +4,6 @@
  * 监听 Twitter 回复弹窗的出现，自动在工具栏中注入 AI 按钮
  */
 
-import React from 'react';
 import ReactDOM from 'react-dom/client';
 import { ReplyToolbarButton } from '../components/ReplyToolbarButton';
 import { TwitterDOM } from '../utils/twitter-dom';

@@ -4,7 +4,7 @@ import '../index.css';
 import { StorageService, ConfigValidator } from '../services/storage-service';
 import { AIService } from '../services/ai-service';
 import type { AIConfig, AIProvider } from '../types';
-import { PROVIDER_URLS, PROVIDER_NAMES, MODEL_SUGGESTIONS, REPLY_STYLES, ErrorHelper, AppError } from '../types';
+import { PROVIDER_URLS, PROVIDER_NAMES, MODEL_SUGGESTIONS, REPLY_STYLES, ErrorHelper } from '../types';
 import { CustomStyleManager } from '../components/CustomStyleManager';
 
 function App() {

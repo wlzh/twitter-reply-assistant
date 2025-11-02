@@ -4,7 +4,7 @@
  * 提供自定义回复风格的 CRUD 功能界面
  */
 
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import { StorageService, ConfigValidator } from '../services/storage-service';
 import type { CustomReplyStyle } from '../types';
 import { MAX_CUSTOM_STYLES, CUSTOM_STYLE_CONSTRAINTS, ErrorHelper } from '../types';
